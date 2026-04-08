@@ -1,0 +1,39 @@
+<div class="max-w-7xl py-8 px-6 mx-auto grid grid-cols-1 md:grid-cols-3 gap-8">
+<div class="flex justify-center items-start">
+    <img [src]="products?.imageUrl" alt="" class="w-full max-w-md object-contain border rounded p-4 bg-white">
+</div>
+<div class="sp-y-4">
+    <h1 class="text-2xl font-semibold">
+    {{products?.name}}
+    </h1>
+    <div class="text-3xl font-bold text-red-600">
+         ₹ {{products?.price}}
+    </div>
+    <p class="text-gray-600">
+        {{products?.description}}
+    </p>
+    <ul class="list-disc pl-5 text-gray-700 space-y-1">
+        <li>High Quality Product</li>
+        <li>Fast Delivery</li>
+        <li>1 Year Warranty</li>
+    </ul>
+</div>
+<div class="border rounded p-6 bg-gray-50 space-y-4 h-fit">
+    <div class="txt-2xl font-bold text-red-600">
+          ₹ {{products?.price}}
+    </div>
+    <p class="text-green-600 font-medium">
+        In Stock
+    </p>
+    <div>
+        <label class="block text-sm mb-1">Quantity</label>
+        <select class="border rounded px-3 py-1 w-full">
+            <option value="1">1</option>
+            <option value="2">2</option>
+            <option value="3">3</option>
+        </select>
+    </div>
+    <button class="w-full bg-yellow-400 hover:bg-yellow-500 py-2 rounded font-semibold" (click)="addToCart()">Add to Cart</button>
+    <button class="w-full bg-orange-500 hover:bg-orange-600 py-2 rounded font-semi-bold text-white">By Now</button>
+</div>
+</div>

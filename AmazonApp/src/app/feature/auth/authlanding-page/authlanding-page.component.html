@@ -1,0 +1,62 @@
+<!-- <h2>Welcome</h2>
+<button routerLink="/auth/login">Login</button>
+<button routerLink="/auth/register">Register</button> -->
+<!-- Navbar -->
+<nav class="bg-blue-600 text-white"> 
+<div class="max-w-7xl mx-auto px-4 py-3 flex justify-between items-center">
+    <h1 class="text-2xl font-bold">Myshop</h1>
+    <div class="space-x-4">
+        <button  routerLink="/auth/login" class="bg-white text-blue-600 px-4 py-2 rounded  hover:bg-gray-200">Login</button>
+        <button routerLink="/auth/register" class="bg-yellow-400 px-4 py-2 text-black rounded hover:bg-yellow-300">Registration</button>
+    </div>
+</div>
+</nav>
+<section class="bg-gray-100 py-16">
+<div class="max-w-7xl mx-auto px-4">
+<h2 class="text-4xl font-bold mb-4">Welcome to Myshop</h2>
+<p class="text-gray-600 mb-6">
+    Buy the best products at the best prices
+</p>    
+<div class="space-x-4">
+    <button  routerLink="/auth/login" class="bg-blue-600 py-3 px-6 text-white rounded-lg hover:bg-blue-700">Login</button>
+    <button class="bg-green-500 py-3 px-6 text-white rounded-lg hover:bg-green-600">Registartion</button>
+</div>
+</div>
+</section>
+<section class="py-12">
+<div class="max-w-7xl mx-auto px-4">
+    <h3 class="text-2xl font-bold text-center mb-2">Feature Products</h3>
+    <div class="grid grid-cols-1  md:grid-cols-2 lg:grid-cols-4 gap-6">
+        <div class="border rounded-lg p-4 shadow">
+            <div class="bg-gray-200 h-40 mb-4">
+                <h4 class="font-bold">Product 1</h4>
+                <p class="text-gray-600">RS 500
+                </p>
+            </div>
+        </div>
+         <div class="rounded-lg border p-4 shadow">
+            <div class="h-40 bg-gray-200 mb-4">
+                <h4 class="font-bold">Product 2</h4>
+                <p class="text-gray-600">RS 300</p>
+            </div>
+        </div>
+          <div class="rounded-lg border p-4 shadow">
+            <div class="h-40 bg-gray-200 mb-4">
+                <h4 class="font-bold">Product 3</h4>
+                <p class="text-gray-600">RS 1000</p>
+            </div>
+        </div>
+          <div class="rounded-lg border p-4 shadow">
+            <div class="h-40 bg-gray-200 mb-4">
+                <h4 class="font-bold">Product 4</h4>
+                <p class="text-gray-600">RS 700</p>
+            </div>
+        </div>
+    </div>
+       
+</div>
+</section>
+<footer class="bg-gray-800 text-white py-6 text-center">
+<p>©2026 MyShop. All rights reserved </p>
+</footer>
+<router-outlet></router-outlet>

@@ -1,0 +1,71 @@
+
+<header class="bg-[#131921] text-white sticky top-0 z-50 w-full overflow-hidden">
+<div class="flex flex-wrap items-center justify-between px-3 py-2 gap-2  w-full">
+  <div class="flex items-center gap-1 cursor-pointer hover:border border-white p-1 md:p-2 ">
+    <span class="text-2xl font-bold text-orange-400">MyShop</span>
+    <!-- <span class="text-xs mt-2 hidden sm:inline">Clone</span> -->
+  </div>
+  <div class="hidden md:flex flex-col text-xs cursor-pointer hover:border border-white p-2 ">
+    <span class="text-gray-300">Deliver to</span>
+  </div>
+<div class="flex w-full md:flex-1 order-3 md:order-none">
+  <select class="hidden sm:block bg-gray-200 text-black px-2 rounded text-sm outline-none flex-shrink-0">
+    <option>All</option>
+    <option>Electronics</option>
+    <option>Fashion</option>
+    <option>Books</option>
+  </select>
+  <input type="text" placeholder="search" class="flex-1 px-3 py-2 text-black outline-none min-w-0" [(ngModel)]="searchText" (keydown.enter)="searchProduct()" (input)="onSearchTextChange()">
+<button class="hidden sm:block bg-orange-400 hover:bg-orange-500 px-4 rounded-r-md flex-shrink-0" (click)="searchProduct()">🔍</button>
+<button class="sm:hidden bg-orange-400 hover:bg-orange-500 p-2 rounded-md flex-shrink-0" (click)="searchProduct()">🔍</button>
+</div>
+<div class="flex item-center gap-2 md:gap-6 text-sm flex-shrink-0">
+ <!-- <div class="hidden md:block cursor-pointer hover:border border-white p-2">
+ EN
+ </div> -->
+ 
+
+<div *ngIf="!isLoggedIn" (click)="goToLogin()" class="flex flex-col cursor-pointer">
+  <span class="text-xs">hello,Sign in</span>
+
+</div>
+<div *ngIf="isLoggedIn" (click)="Logout()" class="flex flex-col cursor-pointer p-2">
+  <span class="text-xs">Welcome</span>
+  <span class="text-xs">{{username}}</span>
+  <span class="font-bold" (click)="Userdashoboardopen()">Account & Lists</span>
+  <span class="font-bold">Logout</span>
+</div>
+
+<div class="hidden sm:flex flex-col cursor-pointer hover:border border-white p-2">
+ <span class="text-xs">Return</span>
+  <span class="font-bold">
+    & Orders</span>
+</div>
+<div class="flex items-center gap-1 cursor-pointer hover:border border-white p-2">
+   🛒
+  <span class="font-bold hidden sm:inline">Cart</span>
+  </div>
+  </div>
+</div>
+<nav class="bg-[#2322f3e] text-white text-sm px-4 py-1 flex gap-4 overflow-x-auto whitespace-nowrap">
+  <a href="#" class="hover:underline flex-shrink-0">All</a>
+  <a href="#" class="hover:underline flex-shrink-0">Today's Deals</a>
+  <a href="#" class="hover:underline flex-shrink-0">Customer Service</a>
+  <a href="#" class="hover:underline flex-shrink-0">Gift Cards</a>
+  <a href="#" class="hover:underline flex-shrink-0">Electronics</a>
+  <a href="#" class="hover:underline flex-shrink-0">Fashion</a>
+  <a href="#" class="hover:underline flex-shrink-0">Books</a>
+
+</nav>
+</header>
+<!-- Digital Electronics 01 | Boolean Theorems & Logic Gates (Part-01) | GATE 2025 series | ECE/EE/IN/CS
+
+
+
+
+
+
+
+
+
+GATE Wallah - EE, EC, CS & IN -->                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                            

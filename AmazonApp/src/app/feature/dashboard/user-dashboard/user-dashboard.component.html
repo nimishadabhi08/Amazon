@@ -1,0 +1,102 @@
+<div class="min-h-screen bg-gray-100 flex">
+
+  <!-- Sidebar -->
+  <div class="w-64 bg-white shadow-lg hidden md:block">
+
+    <div class="p-6 border-b">
+      <h2 class="text-xl font-bold">Your Account</h2>
+    </div>
+
+    <ul class="p-4 space-y-2">
+        <li *ngFor="let menuItem of menuItems">
+            <button (click)="activeTab=menuItem.id" class="w-full text-left p-2 rounded hover:bg-gray-200"
+            [ngClass]="{'bg-yellow-400 font-semibold':activeTab===menuItem.id}">{{menuItem.label}}</button>
+        </li>
+
+      <li>
+        <button
+        (click)="logout()"
+        class="w-full text-left p-2 text-red-500 hover:bg-gray-200 rounded">
+        Logout
+        </button>
+      </li>
+
+    </ul>
+  </div>
+
+
+  <!-- Main Content -->
+  <div class="flex-1 p-6">
+
+    <!-- Header -->
+    <div class="bg-white p-4 rounded shadow mb-6 flex justify-between items-center">
+
+      <h1 class="text-xl font-semibold">
+        Hello {{username}}
+      </h1>
+
+      <div class="text-gray-600">
+        Welcome Back
+      </div>
+
+    </div>
+
+
+    <!-- Dashboard -->
+    <div *ngIf="activeTab==='dashboard'">
+
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+
+        <div class="bg-white p-6 rounded shadow">
+          <h3 class="font-semibold mb-2">Orders</h3>
+          <p class="text-gray-600">View your orders</p>
+        </div>
+
+        <div class="bg-white p-6 rounded shadow">
+          <h3 class="font-semibold mb-2">Address</h3>
+          <p class="text-gray-600">Manage your address</p>
+        </div>
+
+        <div class="bg-white p-6 rounded shadow">
+          <h3 class="font-semibold mb-2">Profile</h3>
+          <p class="text-gray-600">Edit your profile</p>
+        </div>
+
+      </div>
+
+    </div>
+
+
+    <!-- Orders -->
+    <div *ngIf="activeTab==='orders'" class="bg-white p-6 rounded shadow">
+      <h2 class="text-lg font-semibold mb-4">My Orders</h2>
+      <p>No orders found</p>
+    </div>
+    <!-- Address -->
+    <div *ngIf="activeTab==='address'" class="bg-white p-6 rounded shadow">
+      <h2 class="text-lg font-semibold mb-4">My Address</h2>
+      <button class="bg-yellow-400 px-4 py-2 rounded">
+        Add New Address
+      </button>
+    </div>
+    <!-- Profile -->
+    <div *ngIf="activeTab==='profile'" class="bg-white p-6 rounded shadow">
+      <h2 class="text-lg font-semibold mb-4">Profile</h2>
+
+      <input type="text"
+      placeholder="Full Name"
+      class="border p-2 w-full mb-3 rounded">
+
+      <input type="email"
+      placeholder="Email"
+      class="border p-2 w-full mb-3 rounded">
+
+      <button class="bg-blue-500 text-white px-4 py-2 rounded">
+        Update
+      </button>
+
+    </div>
+
+  </div>
+
+</div>
